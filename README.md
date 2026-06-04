@@ -5,7 +5,7 @@ This repository solves the Purplle/Apex Retail engineering challenge: process an
 ## Run In 5 Commands
 
 ```bash
-git clone <your-repo-url>
+git clone <https://github.com/vanaja234/store-intelligence>
 cd store-intelligence
 docker compose up --build -d
 docker compose exec api python -m pipeline.detect --input data/raw --output data/events.jsonl --store-id ST1008
