@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: store-intelligence-api
+    env: docker
+    plan: free
+    envVars:
+      - key: STORE_INTEL_DB
+        value: /app/data/events.db
+      - key: STORE_INTEL_POS
+        value: /app/data/pos_transactions.csv
+      - key: LOG_LEVEL
+        value: INFO
