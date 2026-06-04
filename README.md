@@ -68,16 +68,6 @@ docker compose exec api python -m pipeline.live_dashboard --api-url http://local
 
 This terminal dashboard refreshes unique visitors, conversion rate, queue depth, abandonment, and dwell by zone.
 
-## Deploy
-
-For a hosted demo link, deploy this repository as a Docker web service on Render or Railway. The Dockerfile listens on the platform `PORT` environment variable when present and defaults to port `8000` locally.
-
-After deployment, use the service root URL as the demo link:
-
-```bash
-https://<your-service-name>.onrender.com/
-```
-
 ## Tests
 
 ```bash
